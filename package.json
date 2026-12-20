@@ -117,6 +117,10 @@
                 "type": "text",
                 "description": "Defaults to site description when empty"
             },
+            "show_signup_footer": {
+                "type": "boolean",
+                "default": false
+            },
             "header_style": {
                 "type": "select",
                 "options": [
