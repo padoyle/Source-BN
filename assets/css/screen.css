@@ -157,6 +157,10 @@ a:hover {
     opacity: 0.8;
 }
 
+.font-sans {
+    font-family: var(--font-sans);
+}
+
 .gh-button {
     display: inline-flex;
     gap: 0.4em;
@@ -2038,7 +2042,7 @@ html.gh-navigation-open {
 .gh-article-tag {
     margin-bottom: 12px;
     font-size: 1.3rem;
-    font-weight: 500;
+    font-weight: 650;
     letter-spacing: 0.01em;
     text-transform: uppercase;
     color: var(--ghost-accent-color);
