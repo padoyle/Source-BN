@@ -150,6 +150,7 @@ h1, h2, h3, h4, h5, h6 {
 
 a {
     color: var(--color-darker-gray);
+    font-weight: 550;
     text-decoration: none;
 }
 
@@ -2112,6 +2113,7 @@ html.gh-navigation-open {
 }
 
 .gh-article-author-name {
+    font-family: var(--gh-font-heading, var(--font-sans));
     font-size: 1.6rem;
     font-weight: 650;
     letter-spacing: -0.013em;
