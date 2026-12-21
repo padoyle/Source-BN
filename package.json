@@ -100,6 +100,10 @@
                 "type": "color",
                 "default": "#C1DEAB"
             },
+            "site_text_color": {
+                "type": "color",
+                "default": "#102861"
+            },
             "header_and_footer_color": {
                 "type": "select",
                 "options": [
