@@ -98,7 +98,7 @@
             },
             "site_background_color": {
                 "type": "color",
-                "default": "#C1DEAB"
+                "default": "#D4E3C9"
             },
             "site_text_color": {
                 "type": "color",
