@@ -59,8 +59,8 @@ production stylesheet in assets/built/screen.css
     --color-dark-gray: #444;
     --color-darker-gray: #15171a;
     --color-black: #000;
-    --color-primary-text: #102861;
-    --color-primary-nav: #102861;
+    --color-primary-text: var(--text-color, #102861);
+    --color-primary-nav: var(--color-primary-text);
     --color-secondary-text: rgb(0 0 0 / 0.55);
     --color-border: rgb(0 0 0 / 0.08);
     --color-dark-border: rgb(0 0 0 / 0.55);
@@ -104,6 +104,7 @@ html {
 
 body {
     line-height: 1.6;
+    font-weight: 420;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }

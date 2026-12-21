@@ -20,7 +20,8 @@
     {{!-- Custom background color --}}
     <style>
         :root {
-            --background-color: {{@custom.site_background_color}}
+            --background-color: {{@custom.site_background_color}};
+            --text-color: {{@custom.site_text_color}};
         }
 
         {{!-- Text color is set by the script below, so fall back to a light background when scripting is disabled --}}
