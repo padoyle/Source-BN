@@ -98,7 +98,7 @@
             },
             "site_background_color": {
                 "type": "color",
-                "default": "#ffffff"
+                "default": "#C1DEAB"
             },
             "header_and_footer_color": {
                 "type": "select",
@@ -130,7 +130,7 @@
                     "Off"
                 ],
                 "description": "Landing is recommended for all sites, Highlight & Magazine for those with more content",
-                "default": "Landing",
+                "default": "Search",
                 "group": "homepage"
             },
             "header_text": {
@@ -189,12 +189,12 @@
             },
             "enable_drop_caps_on_posts": {
                 "type": "boolean",
-                "default": false,
+                "default": true,
                 "group": "post"
             },
             "show_related_articles": {
                 "type": "boolean",
-                "default": true,
+                "default": false,
                 "group": "post"
             }
         }
