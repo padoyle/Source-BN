@@ -1,10 +1,81 @@
+# Branching Narrative Site Theme (Source)
+
+The default theme for [Ghost](http://github.com/tryghost/ghost/) edited for [branchingnarrative.co](https://branchingnarrative.co).
+
+## Setup
+
+Assuming no previous attempt to launch a ghost site, you will need to do the following to edit the theme locally.
+
+### Prerequisites
+
+> [!warning]
+> Even if you have these installed, they may need to be updated. Ghost doesn't always fail gracefully and might leave artifacts from a failed run!
+
+#### 1. [Install node.js](https://nodejs.org/en/download)
+
+- Open the [Terminal](https://code.visualstudio.com/docs/terminal/basics). All commands will be run here. Any time there is `text that looks like this` it should be run in the terminal.
+- Ensure the dropdowns have v26.15.1 LTS and your current operating system. Run the commands as listed.
+
+> [!note]
+> Sometimes you will run a command and it will fail. Generally, the error messages will give you a command to run that will fix the problem.
+
+#### 2. Install pnpm: `npx get-pnpm`
+
+### [Install Ghost CLI](https://docs.ghost.org/install/local): `npm install ghost-cli@latest -g`
+
+Once installed, you can always run `ghost help` to see a list of available commands.
+
+### Create the Root folder
+
+1. Create a folder for Branching Narrative. The path to this folder will be referred to as **ROOT** but it will probably be more like /blah/branching-narrative/.
+2. `cd ROOT`.
+
+All commands should be executed from **ROOT**, unless otherwise noted.
+
+### Create Local Ghost Site
+
+1. `mkdir local-ghost`
+2. `ghost install local --dir local-ghost`
+3. Open http://localhost:2368/ghost in the browser.
+4. Enter whatever you want into the sign-up form. (It's only on your computer anyways.)
+5. You should then be able to see the site at `http://localhost:2368`
+
+### Clone this theme
+
+1. Click the green button that says **Code** on the top of this page.
+2. In the dropdown, click **Open with Github Desktop**. This will open a new webpage.
+3. Click the green download button on the new page and follow the instructions.
+4. Return to this page when finished and click the **Code** button again to open the repo in Github Desktop.
+5. Follow the prompts in the application.
+
+The local path of the clone should be the path of the **ROOT** folder.
+
+### Link theme and local Ghost install
+
+The "true version" of the theme is in Source-BN, but the website only knows to render what's in local-ghost. Therefore, we need to create a symbolic link to bridge the two folders.
+
+1. Ensure you are in the **ROOT** folder.
+2. `ln -s Source-BN local-ghost/content/themes && ghost restart`.
+3. Refresh `http://localhost:2368` to see the theme.
+
+### Edit theme values
+
+`code Source-BN/assets/css/screen.css`
+
+Basic theme values are in the Variables section.
+
+## Starting & Stopping Ghost
+
+Ghost runs in a separate background process and remains running until you stop it or restart your computer. So you may find these commands useful for taming it:
+
+    ghost stop to stop Ghost
+    ghost start to start Ghost
+    ghost log views logs
+    ghost ls to list all running Ghost blogs
+
+Run ghost help for a list of available commands, or explore the full Ghost-CLI documentation.
+
 # Source
-
-The default theme for [Ghost](http://github.com/tryghost/ghost/). This is the latest development version of Source! If you're just looking to download the latest release, head over to the [releases](https://github.com/TryGhost/Source/releases) page.
-
-&nbsp;
-
-# First time using a Ghost theme?
 
 Ghost uses a simple templating language called [Handlebars](http://handlebarsjs.com/) for its themes.
 
@@ -25,7 +96,6 @@ One neat trick is that you can also create custom one-off templates by adding th
 - `page-about.hbs` - Custom template for an `/about/` page
 - `tag-news.hbs` - Custom template for `/tag/news/` archive
 - `author-ali.hbs` - Custom template for `/author/ali/` archive
-
 
 # Development
 
@@ -80,7 +150,6 @@ Review and publish the draft GitHub release after the command completes. The pus
 # PostCSS Features Used
 
 - Autoprefixer - Don't worry about writing browser prefixes of any kind, it's all done automatically with support for the latest 2 major versions of every browser.
-
 
 # SVG Icons
 
